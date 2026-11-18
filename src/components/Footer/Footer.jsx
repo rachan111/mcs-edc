@@ -27,7 +27,16 @@ function Footer() {
 
         <div className="footer-credit">
           <span>Built by</span>
-          <strong>@rasadreams</strong>
+
+          <a
+            href="https://www.rasadreams.com/"
+            style={{
+              color: 'inherit',
+              textDecoration: 'none',
+            }}
+          >
+            <strong>@rasadreams</strong>
+          </a>
         </div>
 
       </div>
