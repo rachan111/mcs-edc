@@ -26,11 +26,10 @@
 
   color: var(--color-primary);
 
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 17px;
+  font-weight: 600;
 
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
+  letter-spacing: -0.01em;
 }
 
 .explore-programs-heading h2 {
@@ -345,5 +344,17 @@
 
   .programs-slider-dots {
     margin-top: 20px;
+  }
+}
+
+/* Keep the arrows centred while they shrink on press */
+.programs-slider-arrow.programs-slider-arrow:active {
+  transform: translateY(-50%) scale(0.94);
+  transition-duration: 80ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .programs-slider-arrow.programs-slider-arrow:active {
+    transform: translateY(-50%);
   }
 }

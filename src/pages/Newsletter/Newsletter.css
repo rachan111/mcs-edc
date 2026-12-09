@@ -1,5 +1,5 @@
 .newsletter-page {
-  padding-top: 96px;
+  padding-top: var(--header-height);
 }
 
 
@@ -27,10 +27,9 @@
   display: block;
   margin-bottom: 12px;
   color: #20a9e8;
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .newsletter-hero h1 {
@@ -77,10 +76,9 @@
   display: block;
   margin-bottom: 9px;
   color: var(--color-primary);
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.4px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .newsletter-section-header h2 {
@@ -300,10 +298,9 @@
   display: block;
   margin-bottom: 10px;
   color: var(--color-primary);
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.3px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .newsletter-coming h2 {
@@ -342,10 +339,9 @@
   display: block;
   margin-bottom: 7px;
   color: #20a9e8;
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.4px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .newsletter-contact h2 {
@@ -364,11 +360,10 @@
   padding: 11px 22px;
   background: var(--color-white);
   color: var(--color-primary-dark);
-  border-radius: 4px;
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  border-radius: 980px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
   transition:
     transform 0.2s ease,
     background 0.2s ease;
@@ -381,7 +376,6 @@
 
 .newsletter-contact-inner > a:hover {
   background: #f1f6fa;
-  transform: translateY(-1px);
 }
 
 
@@ -410,7 +404,7 @@
 @media (max-width: 700px) {
 
   .newsletter-page {
-    padding-top: 72px;
+    padding-top: var(--header-height);
   }
 
   .newsletter-hero {
@@ -523,4 +517,17 @@
     font-size: 34px;
   }
 
+}
+
+/* Instant press feedback, matching buttons site-wide */
+.newsletter-contact-inner > a:active {
+  transform: scale(0.97);
+  transition-duration: 80ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .newsletter-contact-inner > a:active {
+    transform: none;
+    filter: brightness(0.92);
+  }
 }

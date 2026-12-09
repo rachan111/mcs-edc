@@ -4,7 +4,7 @@
 ======================================== */
 
 .contact-page {
-  padding-top: 92px;
+  padding-top: var(--header-height);
   background: #f5f8fc;
 }
 
@@ -39,10 +39,9 @@
 .contact-eyebrow {
   margin-bottom: 18px;
   color: #c5e3ff;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .contact-info-panel h1 {
@@ -126,10 +125,9 @@
   display: block;
   margin-bottom: 8px;
   color: #0758a4;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .contact-form-heading h2 {
@@ -438,15 +436,16 @@
   min-height: 49px;
   padding: 13px 18px;
   border: 0;
-  border-radius: 6px;
+  border-radius: 980px;
   background: #0758a4;
   color: #fff;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
   cursor: pointer;
   transition:
     background 0.2s ease,
     transform 0.2s ease;
+  letter-spacing: -0.01em;
 }
 
 .contact-submit-button:hover {
@@ -521,7 +520,7 @@
 
 @media (max-width: 560px) {
   .contact-page {
-    padding-top: 72px;
+    padding-top: var(--header-height);
   }
 
   .contact-section {

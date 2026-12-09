@@ -284,11 +284,10 @@
 
   color: var(--color-primary);
 
-  font-size: 12px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 600;
 
-  text-transform: uppercase;
-  letter-spacing: 1.4px;
+  letter-spacing: -0.01em;
 }
 
 .blog-sidebar-heading h2 {

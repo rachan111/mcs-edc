@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import logo from '../../assets/mcs-edc-logo.png'
+import logo from '../../assets/mcs-edc-logo-transparent.png'
 import './Header.css'
 
 function Header() {
@@ -41,8 +41,6 @@ function Header() {
   const closeMenu = () => {
     setMenuOpen(false)
   }
-
-  const isHomePage = currentPath === '/'
 
   const isProgramsPage =
     currentPath === '/programs' ||
@@ -91,17 +89,10 @@ function Header() {
         >
 
           <a
-            href="/"
-            className={isHomePage ? 'active' : ''}
-          >
-            Home
-          </a>
-
-          <a
             href="/programs"
             className={isProgramsPage ? 'active' : ''}
           >
-            Explore Programs
+            Programs
           </a>
 
           <a
@@ -126,7 +117,7 @@ function Header() {
             href="/about"
             className={isAboutPage ? 'active' : ''}
           >
-            About Us
+            About
           </a>
 
           <a
@@ -166,19 +157,11 @@ function Header() {
       >
 
         <a
-          href="/"
-          className={isHomePage ? 'active' : ''}
-          onClick={closeMenu}
-        >
-          Home
-        </a>
-
-        <a
           href="/programs"
           className={isProgramsPage ? 'active' : ''}
           onClick={closeMenu}
         >
-          Explore Programs
+          Programs
         </a>
 
         <a
@@ -206,7 +189,7 @@ function Header() {
           className={isAboutPage ? 'active' : ''}
           onClick={closeMenu}
         >
-          About Us
+          About
         </a>
 
         <a

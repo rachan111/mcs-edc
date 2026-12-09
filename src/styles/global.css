@@ -18,6 +18,11 @@
 
   /* Layout */
   --container-width: 1200px;
+  --header-height: 64px;
+
+  /* Typography: the device's own system font (San Francisco on Apple devices) */
+  --font-system: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
 
   /* Spacing */
   --section-padding: 80px;
@@ -47,7 +52,9 @@ html {
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-system);
+  -webkit-font-smoothing: antialiased;
+  font-optical-sizing: auto;
   background: var(--color-white);
   color: var(--color-text);
   line-height: 1.6;
@@ -76,6 +83,48 @@ select {
 }
 
 /* =========================================
+   Headings: tighter tracking and leading as
+   type gets bigger, balanced line breaks
+   ========================================= */
+
+h1,
+h2 {
+  letter-spacing: -0.022em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+h3 {
+  letter-spacing: -0.012em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+/* =========================================
+   Buttons: respond the instant they're pressed
+   ========================================= */
+
+button,
+.button-pill {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+button:not(:disabled):active,
+.button-pill:active {
+  transform: scale(0.97);
+  transition-duration: 80ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button:not(:disabled):active,
+  .button-pill:active {
+    transform: none;
+    filter: brightness(0.92);
+  }
+}
+
+/* =========================================
    Common Container
    ========================================= */
 
@@ -94,6 +143,7 @@ select {
 @media (max-width: 768px) {
   :root {
     --section-padding: 60px;
+    --header-height: 56px;
   }
 
   .container {
