@@ -1,5 +1,5 @@
 .success-stories-page {
-  padding-top: 96px;
+  padding-top: var(--header-height);
 }
 
 
@@ -35,11 +35,10 @@
 
   color: #20a9e8;
 
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 17px;
+  font-weight: 600;
 
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
+  letter-spacing: -0.01em;
 }
 
 .success-stories-hero h1 {
@@ -237,11 +236,10 @@
 
   color: var(--color-primary);
 
-  font-size: 12px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 600;
 
-  text-transform: uppercase;
-  letter-spacing: 1.2px;
+  letter-spacing: -0.01em;
 }
 
 .success-story-highlight h3 {
@@ -490,7 +488,7 @@
 
 @media (max-width: 900px) {
   .success-stories-page {
-    padding-top: 80px;
+    padding-top: var(--header-height);
   }
 
   .success-stories-content-section {
@@ -519,7 +517,7 @@
 
 @media (max-width: 700px) {
   .success-stories-page {
-    padding-top: 72px;
+    padding-top: var(--header-height);
   }
 
   .success-stories-hero {

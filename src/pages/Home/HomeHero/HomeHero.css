@@ -5,7 +5,7 @@
   height: 590px;
 
   /* Keeps the hero below the fixed desktop header */
-  margin-top: 96px;
+  margin-top: var(--header-height);
 
   overflow: hidden;
 }
@@ -63,15 +63,16 @@
   color: var(--color-white);
 
   font-size: clamp(44px, 5vw, 72px);
-  line-height: 1.08;
+  line-height: 1.05;
   font-weight: 700;
-  letter-spacing: -1.8px;
+  letter-spacing: -0.028em;
 
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
 }
 
 .home-hero-content h1 span {
   display: block;
+  text-wrap: balance;
 }
 
 .home-hero-line {
@@ -104,7 +105,7 @@
 @media (max-width: 900px) {
   .home-hero {
     height: 540px;
-    margin-top: 80px;
+    margin-top: var(--header-height);
   }
 
   .home-hero-image img {
@@ -127,7 +128,7 @@
 @media (max-width: 700px) {
   .home-hero {
     height: 600px;
-    margin-top: 72px;
+    margin-top: var(--header-height);
   }
 
   .home-hero-image img {
@@ -156,7 +157,7 @@
 
   .home-hero-content h1 {
     font-size: clamp(38px, 10vw, 50px);
-    letter-spacing: -1px;
+    letter-spacing: -0.022em;
   }
 
   .home-hero-line {

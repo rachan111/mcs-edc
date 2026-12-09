@@ -1,5 +1,5 @@
 .programs-page {
-  padding-top: 96px;
+  padding-top: var(--header-height);
 }
 
 /* Hero */
@@ -32,11 +32,10 @@
 
   color: #20a9e8;
 
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 17px;
+  font-weight: 600;
 
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
+  letter-spacing: -0.01em;
 }
 
 .programs-hero-content h1 {
@@ -243,7 +242,7 @@
 
 @media (max-width: 900px) {
   .programs-page {
-    padding-top: 80px;
+    padding-top: var(--header-height);
   }
 
   .programs-hero-content {
@@ -259,7 +258,7 @@
 
 @media (max-width: 700px) {
   .programs-page {
-    padding-top: 72px;
+    padding-top: var(--header-height);
   }
 
   .programs-hero {
